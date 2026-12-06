@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-06T14:26:39.945340+09:00",
+  "selection": "user_accepted_measured_calibration",
+  "num_samples": 10,
+  "validation_sample_count": 2,
+  "source_session": "/home/Minjea/Documents/ChatGPT/MJ/output/calibration/session_20261106_fixed_base",
+  "validation_results": [
+    {
+      "status": "held_out_not_used_for_fit",
+      "sample": "validation/sample_01",
+      "apriltag": {
+        "translation_mm": 1.9411747570840752,
+        "rotation_deg": 0.24338394908600067
+      },
+      "charuco": {
+        "translation_mm": 1.49765575126824,
+        "rotation_deg": 0.11142051643513322
+      },
+      "zed_using_charuco_d405": {
+        "translation_mm": 4.640958311374406,
+        "rotation_deg": 0.17904401026300532
+      }
+    },
+    {
+      "status": "held_out_not_used_for_fit",
+      "sample": "validation/sample_02",
+      "apriltag": {
+        "translation_mm": 1.384567957963473,
+        "rotation_deg": 0.5181480378101853
+      },
+      "charuco": {
+        "translation_mm": 1.4574110682779347,
+        "rotation_deg": 0.24112185883969786
+      },
+      "zed_using_charuco_d405": {
+        "translation_mm": 12.08680322931452,
+        "rotation_deg": 0.5998354621780188
+      }
+    }
+  ],
+  "accuracy_note": "Residual consistency is not absolute accuracy; model discrepancy retained, no nominal correction applied.",
+  "method": "dual_camera_apriltag_with_charuco_d405_reference",
+  "frames": {
+    "base_frame": "link0",
+    "world_frame": "World",
+    "zed_optical_frame": "zed_left_camera_frame_optical"
+  },
+  "world_equals_base": true,
+  "frame_assumption": "Real RB10 configuration World == link0; not the Isaac Sim rotated bridge.",
+  "tag_family": "tag36h11",
+  "tag_id": 1,
+  "tag_size_m": 0.15,
+  "reference_calibration": "/home/Minjea/sketch_robot_ws/d405_eyeinhand_charuco_calibration.json",
+  "T_base_zed_optical": {
+    "translation": [
+      -0.3622932966761113,
+      0.5145199853593204,
+      0.9383909687973409
+    ],
+    "rotation_xyzw": [
+      -0.370422259341272,
+      0.6002863866500363,
+      -0.5934536456286276,
+      0.387629171086545
+    ],
+    "matrix": [
+      [
+        -0.4250619510145311,
+        0.015361010277196663,
+        0.9050339093995232,
+        -0.3622932966761113
+      ],
+      [
+        -0.9047987686560559,
+        0.021200240549197696,
+        -0.42531134247647506,
+        0.5145199853593204
+      ],
+      [
+        -0.02572014848724008,
+        -0.9996572358383248,
+        0.004887207574301222,
+        0.9383909687973409
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "T_world_zed_optical": {
+    "translation": [
+      -0.3622932966761113,
+      0.5145199853593204,
+      0.9383909687973409
+    ],
+    "rotation_xyzw": [
+      -0.370422259341272,
+      0.6002863866500363,
+      -0.5934536456286276,
+      0.387629171086545
+    ],
+    "matrix": [
+      [
+        -0.4250619510145311,
+        0.015361010277196663,
+        0.9050339093995232,
+        -0.3622932966761113
+      ],
+      [
+        -0.9047987686560559,
+        0.021200240549197696,
+        -0.42531134247647506,
+        0.5145199853593204
+      ],
+      [
+        -0.02572014848724008,
+        -0.9996572358383248,
+        0.004887207574301222,
+        0.9383909687973409
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "residuals": {
+    "mean_mm": 7.944806826729757,
+    "max_mm": 11.865123719225231,
+    "per_sample_mm": [
+      8.64403982457069,
+      11.865123719225231,
+      4.824164214910951,
+      5.152626378863353,
+      8.126778278753967,
+      8.378527911679432,
+      11.651759655275148,
+      11.661450528173756,
+      5.580269123468001,
+      3.563328632377042
+    ],
+    "max_deg": 0.6344359592662863,
+    "mean_transform": [
+      [
+        -0.4250619510145311,
+        0.015361010277196663,
+        0.9050339093995232,
+        -0.3622932966761113
+      ],
+      [
+        -0.9047987686560559,
+        0.021200240549197696,
+        -0.42531134247647506,
+        0.5145199853593204
+      ],
+      [
+        -0.02572014848724008,
+        -0.9996572358383248,
+        0.004887207574301222,
+        0.9383909687973409
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

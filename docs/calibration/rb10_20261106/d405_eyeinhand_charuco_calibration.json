@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-06T14:26:39.945340+09:00",
+  "selection": "user_accepted_measured_calibration",
+  "num_samples": 10,
+  "validation_sample_count": 2,
+  "source_session": "/home/Minjea/Documents/ChatGPT/MJ/output/calibration/session_20261106_fixed_base",
+  "validation_results": [
+    {
+      "status": "held_out_not_used_for_fit",
+      "sample": "validation/sample_01",
+      "apriltag": {
+        "translation_mm": 1.9411747570840752,
+        "rotation_deg": 0.24338394908600067
+      },
+      "charuco": {
+        "translation_mm": 1.49765575126824,
+        "rotation_deg": 0.11142051643513322
+      },
+      "zed_using_charuco_d405": {
+        "translation_mm": 4.640958311374406,
+        "rotation_deg": 0.17904401026300532
+      }
+    },
+    {
+      "status": "held_out_not_used_for_fit",
+      "sample": "validation/sample_02",
+      "apriltag": {
+        "translation_mm": 1.384567957963473,
+        "rotation_deg": 0.5181480378101853
+      },
+      "charuco": {
+        "translation_mm": 1.4574110682779347,
+        "rotation_deg": 0.24112185883969786
+      },
+      "zed_using_charuco_d405": {
+        "translation_mm": 12.08680322931452,
+        "rotation_deg": 0.5998354621780188
+      }
+    }
+  ],
+  "accuracy_note": "Residual consistency is not absolute accuracy; model discrepancy retained, no nominal correction applied.",
+  "method": "PARK",
+  "target_type": "charuco",
+  "frames": {
+    "base_frame": "link0",
+    "tcp_frame": "tcp",
+    "d405_optical_frame": "d405_color_optical_frame"
+  },
+  "board": {
+    "squares_x": 5,
+    "squares_y": 7,
+    "square_length_m": 0.03,
+    "marker_length_m": 0.022,
+    "aruco_dict": "DICT_5X5_100"
+  },
+  "T_d405_optical_to_tcp": {
+    "translation": [
+      0.010779953541800287,
+      -0.07693990033881852,
+      0.06870503190488554
+    ],
+    "rotation_xyzw": [
+      0.009979074907150809,
+      -0.694079032126613,
+      0.7198291646437269,
+      -0.0008300328281353356
+    ],
+    "matrix": [
+      [
+        -0.9997994582190044,
+        -0.012657569631542132,
+        0.015518675072634769,
+        0.010779953541800287
+      ],
+      [
+        -0.015047496980756248,
+        -0.036507216415376575,
+        -0.9992200938653191,
+        -0.07693990033881852
+      ],
+      [
+        0.013214241544691419,
+        -0.9992532257043875,
+        0.03630943045236268,
+        0.06870503190488554
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "residuals": {
+    "mean_mm": 1.7805365074686919,
+    "max_mm": 4.6616140229578145,
+    "per_sample_mm": [
+      0.8055826309810097,
+      4.6616140229578145,
+      2.299365201167767,
+      2.225932089121075,
+      1.265783877855252,
+      1.089732668538468,
+      2.586988355211271,
+      0.682269146699133,
+      1.8733381153519464,
+      0.31475896680318405
+    ],
+    "max_deg": 0.5757629227873068,
+    "mean_transform": [
+      [
+        -0.03730731427193104,
+        0.021488722941186256,
+        0.9990727696660402,
+        0.8727008579831352
+      ],
+      [
+        -0.9992889175751807,
+        0.004661398584021231,
+        -0.03741564612117382,
+        0.2167505898866831
+      ],
+      [
+        -0.00546109084701879,
+        -0.9997582238469449,
+        0.02129953842605023,
+        0.925730554302435
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}
